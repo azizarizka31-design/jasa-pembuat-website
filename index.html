@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizka Web Studio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .btn-pesan{
+            display:inline-block;
+            background:#25D366;
+            color:white;
+            padding:10px 15px;
+            border-radius:8px;
+            text-decoration:none;
+            font-weight:bold;
+            margin-top:10px;
+            border:none;
+            cursor:pointer;
+        }
+
+        .btn-pesan:hover{
+            background:#1ebe5d;
+        }
+
+        input{
+            width:100%;
+            padding:8px;
+            margin:5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container">
+        <h1>Rizka Web Studio</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#layanan">Layanan</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#harga">Harga</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="overlay"></div>
+
+    <div class="hero-text">
+
+        <h2>Jasa Pembuatan Website Profesional</h2>
+
+        <p>
+            Kami membuat website modern, cepat, dan profesional untuk bisnis kamu.
+        </p>
+
+        <a id="wa" class="btn" target="_blank">
+            Chat WhatsApp
+        </a>
+
+    </div>
+</section>
+
+<!-- LAYANAN -->
+<section class="layanan" id="layanan">
+    <h2>Layanan Kami</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Website Company</h3>
+            <p>Website company profile profesional untuk perusahaan,
+        UMKM, startup, dan berbagai jenis bisnis agar terlihat
+        lebih terpercaya, modern, dan mudah ditemukan pelanggan
+        di internet. Cocok untuk memperkenalkan layanan,
+        menampilkan portfolio, informasi perusahaan, kontak,
+        dan meningkatkan branding bisnis secara digital..</p>
+        </div>
+
+        <div class="card">
+            <h3>Toko Online</h3>
+            <p>Website toko online modern dengan tampilan menarik,
+        fitur lengkap, dan mudah digunakan untuk menjual produk
+        secara online. Dilengkapi katalog produk, keranjang
+        belanja, sistem checkout, pembayaran, dan desain
+        responsive agar nyaman digunakan di semua perangkat.</p>
+        </div>
+
+        <div class="card">
+            <h3>Website Sekolah</h3>
+            <p>ebsite sekolah modern untuk menyampaikan informasi
+        akademik, pengumuman, jadwal kegiatan, galeri foto,
+        profil sekolah, data guru, hingga informasi pendaftaran
+        siswa baru dengan tampilan profesional dan mudah diakses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Landing Page</h3>
+            <p>Landing page profesional untuk promosi produk, jasa,
+        event, atau bisnis agar terlihat lebih menarik dan
+        meningkatkan peluang mendapatkan pelanggan. Desain dibuat
+        fokus pada tampilan modern, kecepatan akses, dan strategi
+        marketing digital yang efektif.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+
+    <h2>Portfolio</h2>
+
+    <div class="portfolio-container">
+
+        <div class="portfolio-box">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f">
+            <h3>Website Bisnis</h3>
+        </div>
+
+        <div class="portfolio-box">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+            <h3>Toko Online</h3>
+        </div>
+
+        <div class="portfolio-box">
+
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+
+    <h3>Website Sekolah</h3>
+
+</div>
+
+    </div>
+
+</section>
+
+<!-- HARGA -->
+<section class="harga" id="harga">
+
+    <h2>Paket Harga</h2>
+
+    <div class="harga-container">
+
+        <!-- BASIC -->
+        <div class="harga-card">
+            <h3>Basic</h3>
+            <h1>Rp 500K</h1>
+
+            <p>1 Halaman Website</p>
+            <p>Desain Responsive</p>
+            <p>Gratis Domain</p>
+
+            <form onsubmit="kirimWA(event,'Basic')">
+                <input type="text" class="nama" placeholder="Nama kamu" required>
+                <input type="text" class="request" placeholder="Mau bikin apa?" required>
+                <button type="submit" class="btn-pesan">Pesan</button>
+            </form>
+        </div>
+
+        <!-- PREMIUM -->
+        <div class="harga-card unggulan">
+            <h3>Premium</h3>
+            <h1>Rp 1,5 JT</h1>
+
+            <p>5 Halaman Website</p>
+            <p>Desain Premium</p>
+            <p>Gratis Hosting</p>
+
+            <form onsubmit="kirimWA(event,'Premium')">
+                <input type="text" class="nama" placeholder="Nama kamu" required>
+                <input type="text" class="request" placeholder="Mau bikin apa?" required>
+                <button type="submit" class="btn-pesan">Pesan</button>
+            </form>
+        </div>
+
+        <!-- BUSINESS -->
+        <div class="harga-card">
+            <h3>Business</h3>
+            <h1>Rp 3 JT</h1>
+
+            <p>Full Custom Website</p>
+            <p>Admin Panel</p>
+            <p>Support 24 Jam</p>
+
+            <form onsubmit="kirimWA(event,'Business')">
+                <input type="text" class="nama" placeholder="Nama kamu" required>
+                <input type="text" class="request" placeholder="Mau bikin apa?" required>
+                <button type="submit" class="btn-pesan">Pesan</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<!-- KONTAK -->
+<section class="kontak" id="kontak">
+
+    <h2>Hubungi Kami</h2>
+
+    <form id="contactForm">
+        
+
+        <input type="text" id="namaKontak" placeholder="Nama Lengkap" required>
+        <input type="email" id="emailKontak" placeholder="Email" required>
+        <textarea id="pesanKontak" placeholder="Pesan Anda" required></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+        <form id="contactForm">
+            <div style="margin-top:20px; line-height:1.8; text-align:center;">
+    <b>Rizka Web Studio</b><br>
+    📍 Lampaloh, Aceh, Indonesia<br>
+    📞 0857-9702-0758<br>
+    ✉️ rizkawebstudio@gmail.com
+</div>
+        </form>
+
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Rizka Web Studio</p>
+</footer>
+
+<!-- JS HERO WA -->
+<script>
+let namaUser = localStorage.getItem("namaUser");
+
+if(namaUser){
+    document.getElementById("wa").href =
+    "https://wa.me/6285797020758?text=Halo%20saya%20"
+    + namaUser +
+    "%20ingin%20bertanya%20tentang%20website";
+}else{
+    document.getElementById("wa").href =
+    "https://wa.me/6285797020758?text=Halo%20saya%20ingin%20bertanya%20tentang%20website";
+}
+</script>
+
+<!-- JS WHATSAPP PAKET -->
+<script>
+function kirimWA(event,paket){
+    event.preventDefault();
+
+    let form = event.target;
+    let nama = form.querySelector(".nama").value;
+    let request = form.querySelector(".request").value;
+
+    let url =
+    "https://wa.me/6285797020758?text="
+    + "Halo admin%0A%0A"
+    + "Saya ingin pesan paket: " + paket + "%0A"
+    + "Nama: " + nama + "%0A"
+    + "Kebutuhan: " + request;
+
+    window.open(url,"_blank");
+}
+</script>
+
+<!-- JS KONTAK -->
+<script>
+document.getElementById("contactForm")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    let nama = document.getElementById("namaKontak").value;
+    let email = document.getElementById("emailKontak").value;
+    let pesan = document.getElementById("pesanKontak").value;
+
+    let url =
+    "https://wa.me/6285797020758?text="
+    + "Nama: " + nama + "%0A"
+    + "Email: " + email + "%0A"
+    + "Pesan: " + pesan;
+
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
